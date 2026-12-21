@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Lokale Claude-instellingen en geheimen
+.claude/settings.local.json
+**/.claude/settings.local.json
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets*
+credentials*
+
+# Tooling
+node_modules/

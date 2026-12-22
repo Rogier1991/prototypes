@@ -114,11 +114,11 @@ h1{font-size:56px;line-height:1.15;margin:0;font-weight:700;letter-spacing:-.5px
 .spinner{width:20px;height:20px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .8s linear infinite;display:inline-block;flex:none}
 .spinner.lg{width:28px;height:28px}
 @keyframes spin{to{transform:rotate(360deg)}}
-.alert{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:4px;border-left:4px solid;font-size:15px;margin-bottom:20px;background:#fff}
-.alert .ic{width:16px;height:16px;margin-top:3px}
+.alert{display:flex;gap:8px;align-items:flex-start;padding:16px;border-radius:4px;border-left:4px solid;font-size:16px;line-height:1.5;margin-bottom:20px;background:#fff}
+.alert .ic{width:16px;height:16px;margin-top:2px;flex:none}
 .alert.warning{background:var(--warn-bg);border-color:var(--warn)}
 .alert.warning .ic{color:#E0A800}
-.alert.info{border-color:#9DBAD0}
+.alert.info{border-color:#9ABAD1}
 .alert.info .ic{color:var(--ns)}
 .alert.success{background:var(--ok-bg);border-color:var(--ok)}
 .alert.success .ic{color:var(--ok)}
@@ -615,7 +615,7 @@ function vDetail(){
   return page('vouchers','Lounge Vouchers',`<div style="max-width:976px">${body}</div>`,{noTabs:true});
 }
 function vLegacyInfo(active,title){
-  return page(active,title,`<div style="max-width:864px">${alertBox({type:'info',html:`Deze functionaliteit is nog niet beschikbaar in de nieuwe omgeving. Raadpleeg hiervoor de <a href="#/oude-omgeving?van=${active}" style="color:var(--action)">oude</a> omgeving.`})}</div>`);
+  return page(active,title,`<div style="max-width:864px">${alertBox({type:'info',html:`Deze functionaliteit is nog niet beschikbaar in deze omgeving. Raadpleeg hiervoor <a href="#/oude-omgeving?van=${active}" style="color:var(--action)">deze</a> omgeving.`})}</div>`);
 }
 function vCompany(){
   const c=S.user.company;

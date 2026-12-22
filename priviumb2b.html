@@ -532,7 +532,6 @@ function vLogin(){
           ${e.pw?`<div class="ferr">${I('error')}${e.pw}</div>`:''}</div>
         <button type="button" class="forgot" data-go="#/wachtwoord-vergeten">Wachtwoord vergeten?</button>
         <button class="btn btn-primary ${L.loading?'loading':''}" type="submit" ${L.loading?'disabled aria-busy="true"':''}>${L.loading?BSPIN('Bezig met inloggen'):'Inloggen'}</button>
-        <div class="foot">Nog geen account? <button type="button" data-go="#/oude-omgeving?van=account">Account aanmaken</button></div>
       </form>
     </div></main>`;
 }
@@ -689,7 +688,7 @@ function vSuccess(){
     ${receipt(o.qty,o.promo)}</div></div></main>`+footer();
 }
 function vLegacy(){
-  const van=route().q.get('van'); const what={account:'Account aanmaken',facturen:'Facturen',lidmaatschappen:'Lidmaatschappen',bedrijfsgegevens:'Bedrijfsgegevens wijzigen'}[van]||'';
+  const van=route().q.get('van'); const what={facturen:'Facturen',lidmaatschappen:'Lidmaatschappen',bedrijfsgegevens:'Bedrijfsgegevens wijzigen'}[van]||'';
   return `<main class="legacy"><div class="box"><p class="muted" style="margin-bottom:8px">Placeholder uit Figma: “Link naar oude omgeving”</p><h1>Oude Privium-omgeving${what?` – ${what}`:''}</h1>
     <p>In de live situatie gaat de gebruiker hier naar de bestaande Privium Business-omgeving. Die valt buiten dit prototype.</p>
     <button class="btn btn-primary" data-a="history-back">${I('arrowLeft')} Terug</button></div></main>`;
